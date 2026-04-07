@@ -1,0 +1,8 @@
+experta
+rdflib
+owlrl
+scikit-fuzzy
+networkx
+ipywidgets
+numpy
+scipy

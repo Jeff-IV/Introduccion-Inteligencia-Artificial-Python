@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: homework
+Version: 0.1
+Requires-Dist: experta
+Requires-Dist: rdflib
+Requires-Dist: owlrl
+Requires-Dist: scikit-fuzzy
+Requires-Dist: networkx
+Requires-Dist: ipywidgets
+Requires-Dist: numpy
+Requires-Dist: scipy
+Dynamic: requires-dist

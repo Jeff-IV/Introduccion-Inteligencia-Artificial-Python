@@ -1,0 +1,6 @@
+numpy
+skfuzzy
+matpotlib
+collections
+experta
+rdflib
